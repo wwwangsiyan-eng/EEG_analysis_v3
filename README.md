@@ -104,3 +104,22 @@ The correct loader is selected automatically based on the file extension via `Fi
 - Click **Stop** in the Project Manager to gracefully halt batch jobs and save progress.
 - Click **Process** again on a partially-processed project to resume from where it left off.
 - State is persisted in `masterfile.mat` at the project root.
+
+---
+
+## Disclaimer
+
+This software is provided "as is", without warranty of any kind, express or implied,
+including but not limited to the warranties of merchantability, fitness for a
+particular purpose, and noninfringement. It is intended for research use only and has
+not been validated for clinical or diagnostic purposes.
+
+In no event shall the author(s) be liable for any claim, damages, or other liability,
+whether in an action of contract, tort, or otherwise, arising from, out of, or in
+connection with the software or the use or other dealings in the software — including,
+without limitation, any misuse of the software or of data processed with it.
+
+Users are solely responsible for verifying the correctness of any results produced by
+this software and for ensuring their use of it complies with applicable laws,
+regulations, and institutional policies (e.g., IRB/ethics approval, data privacy
+requirements).
